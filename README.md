@@ -93,7 +93,7 @@ dos2unix ./bin/*
 nextflow run main.nf -profile docker --input ../Nextflow_demo/data/test_eset.rds --outdir output --gene_info ../Nextflow_demo/data/gene_info.xlsx --group0 "M" --group1 "U" --comparison "IGHV"
 ```
 
-## Citation
+## 📖 Publication & Citation
 
 If you use this framework in your research, please cite:
 
