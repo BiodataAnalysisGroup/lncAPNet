@@ -95,8 +95,6 @@ nextflow run main.nf -profile docker --input ../Nextflow_demo/data/test_eset.rds
 
 ## Citation
 
-[![DOI](https://shields.io)](https://doi.org/10.1093/bioadv/vbag204)
-
 If you use this framework in your research, please cite:
 
-> Vasileiou, V., *et al.* (2026). *Bioinformatics Advances*, vbag204. https://doi.org/10.1093/bioadv/vbag204
+[![DOI](https://shields.io)](https://doi.org) **([Vasileiou V. et al., 2026](https://doi.org))**
