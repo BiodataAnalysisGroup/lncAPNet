@@ -93,5 +93,10 @@ dos2unix ./bin/*
 nextflow run main.nf -profile docker --input ../Nextflow_demo/data/test_eset.rds --outdir output --gene_info ../Nextflow_demo/data/gene_info.xlsx --group0 "M" --group1 "U" --comparison "IGHV"
 ```
 
-## Citation: 
-([Vasileiou V. et al., 2026]([https://doi.org/10.64898/2025.12.18.695074](https://doi.org/10.1093/bioadv/vbag204)))
+## Citation
+
+[![DOI](https://shields.io)](https://doi.org/10.1093/bioadv/vbag204)
+
+If you use this framework in your research, please cite:
+
+> Vasileiou, V., *et al.* (2026). *Bioinformatics Advances*, vbag204. https://doi.org/10.1093/bioadv/vbag204
