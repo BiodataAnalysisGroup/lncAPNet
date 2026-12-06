@@ -93,5 +93,8 @@ dos2unix ./bin/*
 nextflow run main.nf -profile docker --input ../Nextflow_demo/data/test_eset.rds --outdir output --gene_info ../Nextflow_demo/data/gene_info.xlsx --group0 "M" --group1 "U" --comparison "IGHV"
 ```
 
-## **bioRxiv** link as pre-print: 
-([Vasileiou V. et al., 2026](https://doi.org/10.64898/2025.12.18.695074))
+## 📖 Publication & Citation
+
+If you use this framework in your research, please cite:
+
+**[Vasileiou V. et al., 2026](https://doi.org/10.1093/bioadv/vbag204)** (*Bioinformatics Advances*).
